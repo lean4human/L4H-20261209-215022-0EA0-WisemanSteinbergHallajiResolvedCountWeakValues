@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261209-215022-0EA0-WisemanSteinbergHallajiResolvedCountWeakValues",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $k\\ge 0$, and let $A$ and $B$ be passive linear optical transformations on $k+1$ modes, before and after the weak measurement. Prepare a coherent state of complex amplitude $\\alpha\\ne 0$ in the first mode, with vacuum in every other mode. Weakly measure the photon number in the first mode at the intermediate time. At the final time, post-select on exactly $m$ photons in the first mode and ignore the other modes.\n\nWrite $W_m$ for the weak value with this coherent input and $w$ for the weak value with a single photon in the input mode and exactly one photon detected in the final mode. In the single-photon experiment use the same $A$, $B$ and intermediate number observable.\n\nProve that whenever $m\\in\\mathbb{N}_0$ has nonzero coherent post-selection probability, the coherent no-count event has nonzero probability. For $m=0$, the difference $W_m-W_0$ is zero. For $m>0$, the single-photon post-selection also has nonzero probability and\n$$W_m-W_0=m w.$$",
+          "title": "Wiseman–Steinberg–Hallaji conjecture on photon-number-resolved coherent-state weak values",
+          "value": "Resolving the count gives the weak-value difference for each conditioning event. Its slope in the photon count is the single-photon weak value for the same optical network."
+        },
+        "zh": {
+          "statement": "设 $k\\ge 0$。在 $k+1$ 个模式上，弱测量前后分别施加无源线性光学变换 $A$ 和 $B$。输入时在第一个模式制备复振幅为 $\\alpha\\ne 0$ 的相干态，其余模式均处于真空态。在中间时刻弱测量第一个模式的光子数，在最终时刻按第一个模式恰好探测到 $m$ 个光子作后选择，并忽略其余模式。\n\n记 $W_m$ 为上述相干态输入的弱值。把输入改为第一个模式中的单光子，其余模式仍为真空，保留相同的 $A$、$B$ 和中间光子数观测量。记 $w$ 为这个单光子实验中后选择最终时刻的第一个模式恰好探测到一个光子时的弱值。\n\n证明对每个相干态后选择概率非零的 $m\\in\\mathbb{N}_0$，相干态零计数事件的概率非零。若 $m=0$，则 $W_m-W_0=0$。若 $m>0$，则单光子实验的后选择概率也非零，且\n$$W_m-W_0=m w.$$",
+          "title": "Wiseman–Steinberg–Hallaji 相干态光子数分辨弱值猜想",
+          "value": "分辨计数后，可以逐个确定不同后选择事件对应的弱值差。弱值差随光子数变化的斜率是同一光学网络中的单光子弱值。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Howard M. Wiseman",
+          "Aephraim M. Steinberg",
+          "Matin Hallaji"
+        ],
+        "locator": "Section V, Discussion, printed and PDF p. 6, final paragraph of the main text, sentences beginning “This supports earlier approximate results” and ending “We leave a rigorous proof of this conjecture for future work.”",
+        "path": "README.md",
+        "prior_credit": "Wiseman, Steinberg and Hallaji prove the aggregated click/no-click identity in Theorem 2 and formulate the resolved-count conjecture in Section V. TrureTuring proves the resolved-count identity in D5.S3.Quantum.ResolvedCountWeakValue.result at 0bfd2147cbda680ea2e9b4872abf86ad8ca7d1e5, including the nonzero-probability conclusions and zero-count case.",
+        "revision": "6ef8f11dfb2f8e7432d67efa4e448c426c5111dd",
+        "sha256": "91c8fd9ab7a5d080df02d9b5628587765aed148e1b7423efe6f1ef9e2ae12b8d"
+      },
+      "state": "preparing",
+      "target_digest": "6d2915f5ad03e9892d241fb25106cefb68f53307e6e34331615bc41d402134c2"
+    }
+  }
 }
