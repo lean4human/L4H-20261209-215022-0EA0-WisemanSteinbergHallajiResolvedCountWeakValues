@@ -33,11 +33,11 @@
         "locator": "Section V, Discussion, printed and PDF p. 6, final paragraph of the main text, sentences beginning “This supports earlier approximate results” and ending “We leave a rigorous proof of this conjecture for future work.”",
         "path": "README.md",
         "prior_credit": "Wiseman, Steinberg and Hallaji prove the aggregated click/no-click identity in Theorem 2 and formulate the resolved-count conjecture in Section V. TrureTuring proves the resolved-count identity in D5.S3.Quantum.ResolvedCountWeakValue.result at 0bfd2147cbda680ea2e9b4872abf86ad8ca7d1e5, including the nonzero-probability conclusions and zero-count case.",
-        "revision": "6ef8f11dfb2f8e7432d67efa4e448c426c5111dd",
-        "sha256": "91c8fd9ab7a5d080df02d9b5628587765aed148e1b7423efe6f1ef9e2ae12b8d"
+        "revision": "a2d9f128a6914a339ff6004e7b2053897bc11707",
+        "sha256": "e9a0be892f00f5ea87d8d5a56897e4fe33169d5afad737c065017ea91b56597e"
       },
       "state": "preparing",
-      "target_digest": "6d2915f5ad03e9892d241fb25106cefb68f53307e6e34331615bc41d402134c2"
+      "target_digest": "e18a3904f4f6266c30293a59867b8de6b59a76e34efb0d1e2bc60e6fa1b68c3b"
     }
   }
 }
