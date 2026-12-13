@@ -31,7 +31,7 @@ instance resolvedCountHilbertInnerProduct (H : ResolvedCountHilbert) :
 instance resolvedCountHilbertComplete (H : ResolvedCountHilbert) :
     CompleteSpace H.carrier := H.complete
 
-abbrev resolvedCountHilbertStep (H : ResolvedCountHilbert) : ResolvedCountHilbert where
+noncomputable abbrev resolvedCountHilbertStep (H : ResolvedCountHilbert) : ResolvedCountHilbert where
   carrier := lp (fun _ : ℕ => H.carrier) 2
   normed := inferInstance
   innerProduct := inferInstance

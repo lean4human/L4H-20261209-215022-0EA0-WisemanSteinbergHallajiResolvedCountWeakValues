@@ -19,6 +19,25 @@ Use the completed bosonic Fock space of finitely many modes, with unbounded phot
 $$\frac{\langle U_B U_A\psi, E_m U_B N U_A\psi\rangle}{\langle U_B U_A\psi, E_m U_B U_A\psi\rangle},$$
 when its denominator is nonzero. The number operator is applied on its square-summable domain.
 
+## Source attribution
+
+Authors: Howard M. Wiseman, Aephraim M. Steinberg, Matin Hallaji
+
+Location: Section V, Discussion, printed and PDF p. 6, final paragraph of the main text, sentences beginning “This supports earlier approximate results” and ending “We leave a rigorous proof of this conjecture for future work.”
+
+Wiseman, Steinberg and Hallaji prove the aggregated click/no-click identity in Theorem 2 and formulate the resolved-count conjecture in Section V. TrureTuring proves the resolved-count identity in D5.S3.Quantum.ResolvedCountWeakValue.result at 0bfd2147cbda680ea2e9b4872abf86ad8ca7d1e5, including the nonzero-probability conclusions and zero-count case.
+
+Previous manuscript commit: `6ef8f11dfb2f8e7432d67efa4e448c426c5111dd`
+
+## 中文题面
+
+设 $k\ge 0$。在 $k+1$ 个模式上，弱测量前后分别施加无源线性光学变换 $A$ 和 $B$。输入时在第一个模式制备复振幅为 $\alpha\ne 0$ 的相干态，其余模式均处于真空态。在中间时刻弱测量第一个模式的光子数，在最终时刻按第一个模式恰好探测到 $m$ 个光子作后选择，并忽略其余模式。
+
+记 $W_m$ 为上述相干态输入的弱值。把输入改为第一个模式中的单光子，其余模式仍为真空，保留相同的 $A$、$B$ 和中间光子数观测量。记 $w$ 为这个单光子实验中后选择最终时刻的第一个模式恰好探测到一个光子时的弱值。
+
+证明对每个相干态后选择概率非零的 $m\in\mathbb{N}_0$，相干态零计数事件的概率非零。若 $m=0$，则 $W_m-W_0=0$。若 $m>0$，则单光子实验的后选择概率也非零，且
+$$W_m-W_0=m w.$$
+
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
 # Lean4Human Proof Workspace
