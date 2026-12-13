@@ -24,6 +24,30 @@
           "value": "分辨计数后，可以逐个确定不同后选择事件对应的弱值差。弱值差随光子数变化的斜率是同一光学网络中的单光子弱值。"
         }
       },
+      "review": {
+        "boundary_cases": "k = 0 permits one mode. m = 0 uses the always-defined coherent baseline alone. If T = |(BAe₀)₀|² is zero, only m = 0 has coherent probability. For T > 0 every count has positive coherent probability. α = 0 is outside the stated amplitude domain.",
+        "correspondence": {
+          "conclusion": "The coherent zero-count weak value exists. At zero count the difference is zero. At every admitted positive count the single-photon click weak value exists and the coherent weak-value difference is m times that value.",
+          "correspondence": "The final paragraph's phrase “the single-photon number” refers in context to the single-photon number weak value specified in §IV. The registered theorem retains the ideal exact-count event and both evolutions. Its probability witnesses make explicit when the post-selected ratios are defined.",
+          "definitions": "§II p. 3 Eq. (2) defines the complex effect weak value. §III p. 3 Eqs. (6)–(10) gives the multimode passive evolution, inputs, number observable, exact effect and detected amplitude. §IV p. 4 opening and Eq. (14) specifies the single-photon comparison.",
+          "hypotheses": "For all finite networks with at least one mode, both passive transformations are unrestricted unitary amplitude maps. α is a nonzero complex amplitude in the first input mode. A count is admitted when its coherent probability is nonzero.",
+          "reviewer": "site-review-Zt61tuRZB6t72mR8hPskML3VGYkxdy_o6Zntz8CNwDI",
+          "scope": "Finite mode count with unbounded occupations, an ideal resolving detector, a single number insertion, a single output occupation condition, and the weak-coupling value of Eq. (2). The source's discussion of losses, dark counts, multiple probed or detected modes and aggregate clicks is outside this registered claim.",
+          "source_statement": "Wiseman, Steinberg and Hallaji, arXiv:2211.15761v2, §V p. 6 final main-text paragraph, from “This supports earlier approximate results” through “We leave a rigorous proof of this conjecture for future work.”"
+        },
+        "dependencies": "Target imports Mathlib and constructs the canonical Fock carrier and domain witnesses. Solution.lean lines 1–42 pins TrureTuring, identifies the Fock records by induction, uses proof irrelevance for preparation witnesses, and applies ResolvedCountWeakValue.result. The upstream probability and weak-value definitions unfold to the Target terms. Compiler verification belongs to repository CI.",
+        "domains": "The completed carrier is the iterated ℓ² occupation space. The proof supplies the number-domain condition Σₙ n²‖ψₙ‖² < ∞ for both states at the probe time. The exact-count effect denominator equals the projected probability.",
+        "evidence": {
+          "audit_sha256": "f2927fdea5a6e130afb3d5dc174bba595f64978a45985d881e1dc489cb872945",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8b3cf5ccbcb719e3d29a7ce6506f8e8960accf579aa7665e13e9cc4346b0f7b2"
+        },
+        "nonvacuity": "For any k, A = B = identity and α = 1 gives a Poisson law of mean 1. Every m is admitted and w = 1. Networks with zero transmission in at least two modes give a genuine zero-count-only case.",
+        "preparer": "site-publication-6ef8f11dfb2f8e7432d67efa4e448c426c5111dd",
+        "reviewer": "site-review-Zt61tuRZB6t72mR8hPskML3VGYkxdy_o6Zntz8CNwDI",
+        "source_sha256": "91c8fd9ab7a5d080df02d9b5628587765aed148e1b7423efe6f1ef9e2ae12b8d",
+        "target_digest": "6d2915f5ad03e9892d241fb25106cefb68f53307e6e34331615bc41d402134c2"
+      },
       "source": {
         "authors": [
           "Howard M. Wiseman",
@@ -36,7 +60,7 @@
         "revision": "6ef8f11dfb2f8e7432d67efa4e448c426c5111dd",
         "sha256": "91c8fd9ab7a5d080df02d9b5628587765aed148e1b7423efe6f1ef9e2ae12b8d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6d2915f5ad03e9892d241fb25106cefb68f53307e6e34331615bc41d402134c2"
     }
   }
